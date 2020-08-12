@@ -12,6 +12,10 @@ Use [this invite](https://discord.com/api/oauth2/authorize?client_id=74180766089
 
 # Spell Commands
 
+## 注意点
+
+呪文の発動に誤字などで失敗すると、`aria command`からやり直しになります。
+
 ## Start aria spell
 
 `aria command` 呪文の開始
